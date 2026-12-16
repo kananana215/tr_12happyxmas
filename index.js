@@ -154,8 +154,9 @@ let oldY = 0; // 現在移動中のピースの移動前のY座標
 function drawAll(){
     ctx.clearRect(0, 0, can.width, can.height); // いったん全消去
     let s = pieceSize / 4;
-    ctx.strokeStyle = '#000';
-    ctx.strokeRect(s, s, pieceSize * colMax, pieceSize * rowMax); // 完成形が存在する部分を黒枠で囲む
+    // ctx.strokeStyle = '#000';
+    ctx.strokeStyle = '#fff';
+    ctx.strokeRect(s, s, pieceSize * colMax, pieceSize * rowMax - 100); // 完成形が存在する部分を囲む
  
     pieces.forEach(piece => {
         piece.Draw();
